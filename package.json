@@ -1,0 +1,36 @@
+{
+  "name": "kql-to-elastic",
+  "version": "1.0.0",
+  "description": "Convert Kibana Query Language (KQL) queries to Elasticsearch Query DSL",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "kql",
+    "kibana",
+    "elasticsearch",
+    "elastic",
+    "query",
+    "parser",
+    "dsl",
+    "kuery"
+  ],
+  "author": "AvishaiDotan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AvishaiDotan/kqlToElastic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AvishaiDotan/kqlToElastic/issues"
+  },
+  "homepage": "https://github.com/AvishaiDotan/kqlToElastic#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
